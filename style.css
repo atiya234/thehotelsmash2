@@ -1,0 +1,250 @@
+body, html {
+    margin: 0;
+    padding: 0; 
+    width: 100%;
+    overflow-x: hidden; 
+}
+ * { 
+    box-sizing: border-box; 
+}
+ .carousel-item img { 
+    height: 100vh; 
+    object-fit: cover;
+ } 
+ .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .card-img-top { height: 180px; } 
+} 
+ section { 
+    padding-top: 50px; 
+    padding-bottom: 50px;
+} 
+footer p { 
+     margin: 0;
+     font-size: 14px; 
+}
+/* Gradient text */
+.text-gradient {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hero section */
+.hero {
+  height: 100vh;
+  background: url('img4.webp') center/cover no-repeat;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Gradient button */
+.btn-gradient {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+.btn-gradient:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 5px 15px rgba(255, 75, 43, 0.5);
+}
+
+/* Glass effect cards */
+.glass {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease;
+}
+.glass:hover {
+  transform: translateY(-5px);
+}
+
+/* Zoom effect for gallery */
+.zoom-img {
+  transition: transform 0.6s ease;
+  cursor: pointer;
+}
+.zoom-img:hover {
+  transform: scale(1.1);
+}
+/* Gallery Image Zoom */
+.gallery-img {
+  transition: transform 0.6s ease-in-out; /* smooth zoom */
+  border-radius: 12px; /* soft corners */
+  box-shadow: 0px 4px 15px rgba(255, 20, 147, 0.3); /* pink glow */
+}
+
+.gallery-img:hover {
+  transform: scale(1.08); /* zoom in slightly */
+  cursor: pointer;
+  box-shadow: 0px 6px 20px rgba(255, 20, 147, 0.6); /* stronger glow */
+}
+/* Hover Effect for Why Choose Us */
+.hover-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-radius: 15px;
+}
+
+.hover-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0px 10px 25px rgba(255, 20, 147, 0.4);
+}
+/* Banner Background */
+.banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url('nishat.jpg') no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Smooth Text Animation */
+.banner h1 {
+  animation: fadeDown 1.5s ease-in-out;
+}
+
+.banner p {
+  animation: fadeUp 2s ease-in-out;
+}
+
+.banner .btn {
+  transition: all 0.4s ease-in-out;
+}
+
+.banner .btn:hover {
+  background-color: #fff;
+  color: #d63384;
+  transform: scale(1.1);
+}
+
+/* Keyframes */
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Section title */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #d81b60;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #d81b60;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Specials card */
+.special-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.special-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.special-card:hover img {
+  transform: scale(1.1);
+}
+
+.special-content {
+  padding: 20px;
+}
+
+.special-content h4 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.special-content p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.special-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
+/* Section title style */
+.section-title {
+  color: #e63946;
+  font-size: 2.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #e63946;
+  display: block;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Icon styling */
+.icon-box {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Card hover effect */
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+}
+
+.hover-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+.hover-card:hover .icon-box {
+  transform: scale(1.2);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}

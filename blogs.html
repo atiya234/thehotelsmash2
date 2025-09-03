@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Hotel Smash - Blog</title>
+
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<script src="js/bootstrap.bundle.min.js" defer></script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<style>
+  html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+    body {
+        background-color: #001427;
+        color: #333;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .navbar {
+            background-color: #001427;
+        }
+
+        .navbar-brand {
+            color: #001427 !important;
+        }
+
+        .navbar-nav .nav-link {
+            color: #ffff !important;
+            font-weight: 500;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #001427 !important;
+        }
+    h3, h2 {
+        color: #d22f60;
+        font-weight: 700;
+        margin-top: 1rem;
+    }
+    p {
+        line-height: 1.7;
+    }
+    .blog-card {
+        background-color: #ffe6f0;
+        border-radius: 15px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .blog-image {
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        margin-bottom: 1rem;
+    }
+    .btn-custom {
+        background-color: #d22f60;
+        color: #fff;
+        font-weight: 600;
+        border-radius: 50px;
+        padding: 0.5rem 2rem;
+        transition: 0.3s ease;
+    }
+    .btn-custom:hover {
+        background-color: #fff;
+        color: #d22f60;
+        border: 2px solid #d22f60;
+    }
+    .newsletter-section {
+        background-color: #001427;
+        color: #fff;
+        padding: 3rem 1rem;
+        border-radius: 15px;
+        margin-top: 2rem;
+    }
+    .newsletter-section input {
+        border-radius: 50px;
+    }
+    footer {
+        background-color: #708d81;
+        color: #fff;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+    footer a {
+        color: #fff;
+        margin: 0 0.5rem;
+        font-size: 1.2rem;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="container-fluid py-3">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a href="index.html" class="navbar-brand fw-bold text-danger">
+        <em>The Hotel Smash</em>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="myNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="menus.html" class="nav-link">Menus</a></li>
+          <li class="nav-item"><a href="explore.html" class="nav-link">Explore</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="basket.html" class="nav-link">Basket</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="blogs.html" class="nav-link active">Blogs</a></li>
+          <li class="nav-item"><a href="book-table.html" class="nav-link">Book A Table</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Blog Hero -->
+<section class="container my-5 text-center">
+  <img src="blog1.webp" alt="blog1" class="img-fluid blog-image">
+</section>
+
+<!-- Blog Content -->
+<section class="container blog-card">
+  <h3>Prashad’s Minal Patel wins Chef of the Year</h3>
+  <p>Written by <span class="text-danger">news@prashad.co.uk</span> on <span class="text-danger">12th March 2025</span>. Posted in Blog, Events, News.</p>
+  <p>Our very own Prashad Head Chef, Minal Patel, took home the prestigious Chef of <span class="text-danger">the Year award at the 2025 Oliver Awards.</span></p>
+  <p>Minal held her own against Michelin-starred chefs, bringing authentic Gujarati food to the show for the first time in its twenty-year history.</p>
+</section>
+
+<section class="container blog-card text-center">
+  <img src="cheif.jpg" alt="chef" class="img-fluid blog-image">
+  <p>The top North East and Yorkshire chefs compete to represent the region on Great British Menu</p>
+</section>
+
+<section class="container blog-card">
+  <h3>Use it or lose it; the hospitality scene needs you</h3>
+  <p>Leeds’ institutions are closing their doors, making it more important than ever to support your favourite dining spots. Your support counts!</p>
+</section>
+
+<section class="container blog-card text-center">
+  <img src="award.jpg" class="img-fluid blog-image" alt="award">
+  <p>All the winners of the 2025 Oliver Awards in Leeds</p>
+</section>
+
+<section class="container blog-card">
+  <h3>Empowering women in the hospitality industry</h3>
+  <p>With the awards ceremony near International Women’s Day, Minal becomes an inspiring figure for female chefs. The <span class="text-danger">Women in the Food Industry community</span> celebrates women across the UK.</p>
+</section>
+
+<section class="container blog-card text-center">
+  <img src="table.webp" alt="table" class="img-fluid blog-image">
+  <p>The new, 9-course tasting menu inspired by Minal’s Great British Menu dishes</p>
+</section>
+
+<section class="container blog-card text-center">
+  <h3>Try the award-winning menu from the Chef of the Year</h3>
+  <p>Book your table now and experience Minal’s award-winning dishes.</p>
+  <a href="index.html" class="btn btn-custom mt-3">Home</a>
+</section>
+
+<!-- Leave a Reply -->
+<section class="container blog-card">
+  <h3>Leave a Reply</h3>
+  <p>Your email address will not be published. Required fields are marked *</p>
+  <form>
+    <div class="mb-3">
+      <label class="form-label">Your Name</label>
+      <input type="text" class="form-control" placeholder="Enter your name">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Your Email</label>
+      <input type="email" class="form-control" placeholder="Enter your email">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Message</label>
+      <textarea class="form-control" rows="5" placeholder="Write your message"></textarea>
+    </div>
+    <button type="submit" class="btn btn-custom">Send Message</button>
+  </form>
+</section>
+
+<!-- Newsletter & Contact -->
+<section class="container-fluid newsletter-section mt-5">
+  <div class="row text-center text-md-start">
+    <div class="col-md-6 mb-3 mb-md-0">
+      <h2>Sign Up</h2>
+      <p>Be part of the Smash family to receive the latest news and offers.</p>
+      <input type="email" class="form-control mb-3" placeholder="Enter your Email">
+      <button class="btn btn-light text-danger fw-bold">Subscribe Now</button>
+    </div>
+    <div class="col-md-6">
+      <h2>Find Us</h2>
+      <p><strong>Smash Restaurant</strong></p>
+      <p>123 Food Street, Bradford</p>
+      <p>West Yorkshire, UK</p>
+      <p>Phone: <span class="text-danger"><strong>+44 1234 567890</strong></span></p>
+      <p>Email: <span class="text-danger"><strong>smash.co.uk</strong></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p class="mb-2">&copy; 2025 The Hotel Smash | Crafted with ❤️</p>
+  <div>
+    <a href="#"><i class="bi bi-facebook"></i></a>
+    <a href="#"><i class="bi bi-instagram"></i></a>
+    <a href="#"><i class="bi bi-twitter"></i></a>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hotel Smash - Basket</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js" defer></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<style>
+       html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+     
+        body {
+            background-color: #001427;
+            color: #000;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .navbar {
+            background-color: #001427;
+        }
+
+        .navbar-brand {
+            color: #001427 !important;
+        }
+
+        .navbar-nav .nav-link {
+            color: #ffff !important;
+            font-weight: 500;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #001427 !important;
+        }
+</style>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="container-fluid">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a href="index.html" class="navbar-brand fw-bold">
+                    <em><span class="text-danger">The Hotel Smash</span></em>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="myNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="menus.html" class="nav-link">Menus</a></li>
+                        <li class="nav-item"><a href="explore.html" class="nav-link">Explore</a></li>
+                        <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+                        <li class="nav-item"><a href="basket.html" class="nav-link active">Basket</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                        <li class="nav-item"><a href="blogs.html" class="nav-link">Blogs</a></li>
+                        <li class="nav-item"><a href="book-table.html" class="nav-link">Book A Table</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Basket Section -->
+    <section class="container-fluid py-5 text-center" style="background-color:  #001427;">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4 text-danger">Your Basket</h2>
+            <p class="mb-4 text-light">Looks like your basket is empty! Explore our shop and add your favorite items.</p>
+            <img src="basket.jpg" alt="Basket" class="img-fluid mb-4" style="max-width: 200px;">
+            <div>
+                <a href="shop.html" class="btn btn-light btn-lg text-danger fw-bold">
+                    <i class="bi bi-cart-plus "></i> Continue Shopping
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sign Up & Find Us Section -->
+    <section class="container-fluid py-5" style="background-color:  #001427;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 border-end border-white">
+                    <h2 class="text-danger">Sign Up</h2>
+                    <p><b class="text-light">Be part of the Smash family to receive the latest news and offers.</b></p>
+                    <input type="email" class="form-control mb-3" placeholder="Enter your Email">
+                    <button class="btn btn-light text-danger fw-bold">Subscribe Now</button>
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="text-danger">Find Us</h2>
+                    <p><b class="text-light">Smash Restaurant</b></p>
+                    <p><b class="text-light">123 Food Street, Bradford</b></p>
+                    <p><b class="text-light">West Yorkshire, UK</b></p>
+                    <p><b class="text-light">Phone:</b> <span class="text-danger"><b>+44 1234 567890</b></span></p>
+                    <p><b class="text-light">Email:</b> <span class="text-danger"><b>smash.co.uk</b></span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    
+  <footer class="text-center py-4 border-top border-danger" style="background-color: #708d81; color: black;">
+    <p class="mb-0">&copy; 2025 Smash | Crafted with ❤️</p>
+  </footer>
+
+</body>
+
+</html>
